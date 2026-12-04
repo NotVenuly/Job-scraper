@@ -68,8 +68,8 @@ int main(int argc, char** argv) {
     string file = "jobs/page-";
     map<string, pair<string, string>> jobData;
 
-    const int totalPages = 20;
-    const int initialPage = 99;
+    const int totalPages = 35;
+    const int initialPage = 12;
     
     SiteConfig joblyConfig{
         "Jobly",
